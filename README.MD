@@ -2,7 +2,7 @@
 
 TalkTO is a modern, lightweight C# Windows Forms application designed to test and monitor network connectivity between two computers. It uses a bidirectional "keepalive" ping-pong protocol to visualize real-time message confirmation across a network.
 
-![TalkTO Logo](icon2.ico)
+![TalkTO](appimg.png)
 
 ## 🚀 Key Features
 
