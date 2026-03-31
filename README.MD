@@ -37,7 +37,7 @@ To **Publish** as a single-file executable (includes all dependencies):
 ```powershell
 dotnet publish TalkTO.csproj -c Release /p:PublishProfile=Properties\PublishProfiles\FolderProfile.pubxml
 ```
-*The output will be generated in `TalkTO\bin\Publish\TalkTO.exe`.*
+*The output will be generated in `bin\Publish\TalkTO.exe`.*
 
 ## 🚦 Quick Start
 
