@@ -30,12 +30,12 @@ TalkTO is a modern, lightweight C# Windows Forms application designed to test an
 
 To build the project for debugging:
 ```powershell
-dotnet build TalkTO\TalkTO.csproj
+dotnet build TalkTO.csproj
 ```
 
 To **Publish** as a single-file executable (includes all dependencies):
 ```powershell
-dotnet publish TalkTO\TalkTO.csproj -c Release /p:PublishProfile=TalkTO\Properties\PublishProfiles\FolderProfile.pubxml
+dotnet publish TalkTO.csproj -c Release /p:PublishProfile=Properties\PublishProfiles\FolderProfile.pubxml
 ```
 *The output will be generated in `TalkTO\bin\Publish\TalkTO.exe`.*
 
