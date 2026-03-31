@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11505.172 d18.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TalkTO", "TalkTO.csproj", "{6C42ECC9-C68F-261B-F51E-9E1E977BFF9C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6C42ECC9-C68F-261B-F51E-9E1E977BFF9C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C42ECC9-C68F-261B-F51E-9E1E977BFF9C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C42ECC9-C68F-261B-F51E-9E1E977BFF9C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C42ECC9-C68F-261B-F51E-9E1E977BFF9C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {294745A7-89B3-4DF3-8FD2-B61319B4FE4E}
+	EndGlobalSection
+EndGlobal
